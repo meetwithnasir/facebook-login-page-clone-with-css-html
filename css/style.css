@@ -1,0 +1,135 @@
+/************ Basic reset ***********/
+*,
+*::after,
+*::before {
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px;
+    color: #111;
+    
+}
+
+input {
+    width: 100%;
+    padding: 18px;
+    border-radius: 15px;
+    border: 1px solid rgb(166, 164, 164);
+    margin-bottom: 10px;
+}
+
+input::placeholder {
+    font-size: 15px;
+}
+input:focus {
+    border: 1px solid #111;
+    outline: none;
+}
+
+input:hover {
+    border: 1px solid #111;
+}
+
+button {
+    width: 100%;
+    color: #fff;
+    background-color: #1877f2;
+    border-radius: 20px;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    margin-top: 16px;
+}
+
+
+/************ main styling start ************/
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    height: 80vh;
+    padding: 10px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 400px;
+    height: auto;
+}
+
+/************ Heading section  ************/
+.heading {
+    padding: 15px 0;
+}
+
+.backto {
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.arrow {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-top: 2px solid #111;
+    border-left: 2px solid #111;
+    transform: rotate(-45deg);
+}
+
+/************ Fortgot pass section ************/
+.forgottenpass {
+    margin: 12px;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.forgottenpass:hover {
+    background-color: rgb(240, 240, 240);
+}
+
+
+/************ Create new account section ************/
+.createnewac {
+    border: 1px solid #1877f2;
+    border-radius: 15px;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: 35px;
+    color: #1877f2;
+}
+
+.createnewac:hover {
+    background-color: rgb(243, 242, 242);
+}
+
+
+.metalogo {
+    max-width: 70px;
+    margin: 0;
+    padding: 0;
+}
+
+
+/********** media query ***********/
+
+@media (max-width:320px) {
+    a {
+        font-size: 14px;
+    }
+     input::placeholder {
+         color: gray;
+        font-size:10px;
+    }
+}
+
